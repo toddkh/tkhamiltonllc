@@ -46,11 +46,7 @@ const experience = [
 		summary: 'Publisher of niche interest websites and ebooks.',
 		note: {
 			label: 'Noteable Client',
-			prefix: 'Published ',
-			name: '300guitars.com',
-			href: 'https://300guitars.com',
-			detail:
-				', a leading niche guitar tech website and a guitar maintenance ebook generating thousands of sales',
+			text: 'Published 300guitars.com (retired 2026), a leading niche guitar tech website and a guitar maintenance ebook generating thousands of sales',
 		},
 	},
 ];
@@ -175,11 +171,7 @@ const experience = [
 								{item.note ? (
 									<p class="exp-note">
 										<span class="exp-note-label">{item.note.label}</span>
-										{item.note.prefix}
-										<a href={item.note.href} target="_blank" rel="noopener noreferrer">
-											{item.note.name}
-										</a>
-										{item.note.detail}
+										{item.note.text}
 									</p>
 								) : null}
 							</div>
