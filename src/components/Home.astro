@@ -79,18 +79,18 @@ const experience = [
 		</div>
 
 		<div class="hero-copy">
-			<p class="eyebrow animate" style="--d: 0s">TK Hamilton LLC</p>
-			<h1 class="animate" style="--d: 0.08s">Todd Hamilton</h1>
-			<p class="role animate" style="--d: 0.16s">Clear thinking & deep experience for your technology projects</p>
-			<p class="lede animate" style="--d: 0.24s">
+			<p class="eyebrow animate">TK Hamilton LLC</p>
+			<h1 class="animate">Todd Hamilton</h1>
+			<p class="role animate">Clear thinking & deep experience for your technology projects</p>
+			<p class="lede animate">
 				Lifelong technology experience in Strategy, Product Management, Front End
 				Development, Teaching and Training. Start-ups, new product initiatives, oversight & more.
 			</p>
-			<div class="hero-actions animate" style="--d: 0.32s">
+			<div class="hero-actions animate">
 				<a class="btn" href="#contact">Get In Touch</a>
 				<a class="btn-ghost" href="#experience">View Experience</a>
 			</div>
-			<address class="biz animate" style="--d: 0.4s">
+			<address class="biz animate">
 				<strong>TK Hamilton LLC</strong>
 				<span>St Petersburg, FL</span>
 				<a href="mailto:todd@tkhamilton.com">todd@tkhamilton.com</a>
@@ -714,6 +714,23 @@ const experience = [
 		transform: translateY(18px);
 		animation: rise 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 		animation-delay: var(--d, 0s);
+	}
+
+	/* Staggered hero entrance (kept in CSS so the CSP can forbid inline style attributes) */
+	.hero-copy > .animate:nth-child(2) {
+		--d: 0.08s;
+	}
+	.hero-copy > .animate:nth-child(3) {
+		--d: 0.16s;
+	}
+	.hero-copy > .animate:nth-child(4) {
+		--d: 0.24s;
+	}
+	.hero-copy > .animate:nth-child(5) {
+		--d: 0.32s;
+	}
+	.hero-copy > .animate:nth-child(6) {
+		--d: 0.4s;
 	}
 
 	.reveal {
